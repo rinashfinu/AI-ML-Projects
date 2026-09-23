@@ -1,6 +1,10 @@
-print("Hello Git!")
-print("Hello Git!")
-print("I am learning Git and GitHub.")
-print("I am learning Git and GitHub.")
-print("Hello Git!")
-print("I am learning Git!")
+emails = [" Riya@gmail.com ", "ARUN@GMAIL.COM"]
+
+cleaned_emails = []
+
+for email in emails:
+    email = email.strip().lower()
+    cleaned_emails.append(email)
+
+print(cleaned_emails)
+
